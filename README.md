@@ -3,14 +3,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 [![Python: 3.9+ stdlib only](https://img.shields.io/badge/Python-3.9%2B_zero_deps-blue.svg)](#quick-start)
 
-<p align="center">
-  <strong><a href="https://p054007089.itch.io/mcp-config-doctor" target="_blank" rel="noopener">▶ Try Free Browser Analyzer on itch.io (Zero Uploads)</a></strong>
-  &nbsp;&middot;&nbsp;
-  <a href="https://hocheung5.gumroad.com/l/mcp-config-doctor/LAUNCH" target="_blank" rel="noopener">Pro 8-Tool Local MCP Server ($6.99 w/ Code LAUNCH, Reg. $9.99)</a>
-</p>
-
-<p align="center"><a href="https://p054007089.itch.io/mcp-config-doctor" target="_blank" rel="noopener"><img src="https://img.itch.zone/aW1nLzM1MDA2NDE2LmdpZg==/original/tUv3HX.gif" alt="MCP Config Doctor Animated Preview" width="630" /></a></p>
-
 A tiny, **zero-dependency** Python CLI that checks the two things that quietly break AI coding setups:
 
 1. **MCP server config files** (`mcpServers` JSON) that point at executables or paths that do not exist, repeat a server name, or leave env values empty.
@@ -72,6 +64,10 @@ User-level files are only read when you pass `--include-user-level` to `scan`.
 | Context audit: duplicate lines, dead path references, hardcoded home paths, heuristic contradictions | - | Included |
 | `AGENTS.md` starter generator, `mcpServers` JSON to Codex TOML converter | - | Included |
 | Full end-to-end unit test suite + example configs for 4 clients | - | Included |
+
+## Related Free Daily Resource
+
+- **AI Builder & MCP Signal Daily (Free Top-5 Archive)**: Ad-free primary-source links verified `HTTP 200` (zero social-platform scraping, zero copied articles) — [read on GitHub](https://github.com/p054007089-ship-it/daily-ai-signal-digest) or [subscribe to the full 4-track briefing on Gumroad ($2.88/mo or $25/yr · Pro $9.99/mo or $89/yr)](https://hocheung5.gumroad.com/l/ai-builder-signal-daily).
 
 ## License
 
