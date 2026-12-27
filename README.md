@@ -8,7 +8,7 @@ A tiny, **zero-dependency** Python CLI that checks the two things that quietly b
 1. **MCP server config files** (`mcpServers` JSON) that point at executables or paths that do not exist, repeat a server name, or leave env values empty.
 2. **Context files** (`CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `GEMINI.md`) that grew so large they eat your prompt budget.
 
-Everything is **read-only**. The Lite CLI never launches your MCP servers, never writes to your configs and makes no network calls.
+Everything is **read-only**. Lite ships both a 3-command CLI (`mcpdoctor_lite.py`) and a minimal **2-tool stdio MCP server** (`mcp_doctor_lite_server.py`). Neither launches your configured servers, writes to your configs, or makes network calls.
 
 ## Commands
 
@@ -30,6 +30,23 @@ python3 mcpdoctor_lite.py scan /path/to/your/project
 python3 mcpdoctor_lite.py lint-config /path/to/your/project/.mcp.json
 python3 mcpdoctor_lite.py estimate-context /path/to/your/project
 python3 -I -m unittest discover -s tests      # run the bundled tests
+```
+
+## Optional: Lite stdio MCP Server (2 read-only tools)
+
+`mcp_doctor_lite_server.py` speaks JSON-RPC 2.0 over `stdio` (diagnostics go strictly to `stderr`; `stdout` carries JSON-RPC only). It exposes two read-only tools: `mcp_doctor_scan` and `mcp_doctor_lint_json` (JSON only; no TOML, secret scan, or handshake probe).
+
+Example `mcpServers` entry for Claude Code (`.mcp.json`) or Cursor (`.cursor/mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "mcp-config-doctor-lite": {
+      "command": "python3",
+      "args": ["/path/to/mcp-config-doctor-lite/mcp_doctor_lite_server.py"]
+    }
+  }
+}
 ```
 
 Documented config locations the `scan` command knows about:
@@ -56,7 +73,8 @@ User-level files are only read when you pass `--include-user-level` to `scan`.
 | Capability | Lite (this repo, MIT) | [MCP Config Doctor Pro ($6.99 with code `LAUNCH`, regular $9.99)](https://hocheung5.gumroad.com/l/mcp-config-doctor/LAUNCH) |
 | :--- | :---: | :---: |
 | `scan`, JSON config lint, context size estimate | Included | Included |
-| Local stdio MCP server exposing 8 diagnostic tools to your agent | - | Included |
+| Minimal read-only stdio MCP server (2 tools: `mcp_doctor_scan`, `mcp_doctor_lint_json`) | Included | Included |
+| Full local stdio MCP server exposing 8 diagnostic tools to your agent | - | Included |
 | Codex TOML validation (Python 3.11+) | - | Included |
 | Masked secret scan (`sk-`, `ghp_`, `AKIA`, private keys...) | - | Included |
 | Handshake probe (`initialize` + `tools/list`; dry-run by default, needs `--allow-exec`) | - | Included |
