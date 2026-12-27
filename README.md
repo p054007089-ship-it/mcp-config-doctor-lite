@@ -3,6 +3,14 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 [![Python: 3.9+ stdlib only](https://img.shields.io/badge/Python-3.9%2B_zero_deps-blue.svg)](#quick-start)
 
+<p align="center">
+  <strong><a href="https://p054007089.itch.io/mcp-config-doctor" target="_blank" rel="noopener">▶ Try Free Browser Analyzer on itch.io (Zero Uploads)</a></strong>
+  &nbsp;&middot;&nbsp;
+  <a href="https://hocheung5.gumroad.com/l/mcp-config-doctor/LAUNCH" target="_blank" rel="noopener">Pro 8-Tool Local MCP Server ($6.99 w/ Code LAUNCH, Reg. $9.99)</a>
+</p>
+
+<p align="center"><a href="https://p054007089.itch.io/mcp-config-doctor" target="_blank" rel="noopener"><img src="https://img.itch.zone/aW1nLzM1MDA2NDE2LmdpZg==/original/tUv3HX.gif" alt="MCP Config Doctor Animated Preview" width="630" /></a></p>
+
 A tiny, **zero-dependency** Python CLI that checks the two things that quietly break AI coding setups:
 
 1. **MCP server config files** (`mcpServers` JSON) that point at executables or paths that do not exist, repeat a server name, or leave env values empty.
