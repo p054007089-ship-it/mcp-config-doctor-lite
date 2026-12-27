@@ -1,0 +1,11 @@
+# Minimal stdio manifest for MCP directories supporting Smithery YAML
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    (config) => ({
+      command: 'python3',
+      args: ['mcp_doctor_lite_server.py']
+    })
