@@ -2,6 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 [![Python: 3.9+ stdlib only](https://img.shields.io/badge/Python-3.9%2B_zero_deps-blue.svg)](#quick-start)
+[![Glama Score](https://glama.ai/mcp/servers/p054007089-ship-it/mcp-config-doctor-lite/badges/score.svg)](https://glama.ai/mcp/servers/p054007089-ship-it/mcp-config-doctor-lite)
+
+<p align="center">
+  <strong><a href="https://p054007089.itch.io/mcp-config-doctor" target="_blank" rel="noopener">&#9654; Free Browser MCP Config Checker on itch.io (No Signup)</a></strong>
+  &nbsp;&middot;&nbsp;
+  <a href="https://p054007089.itch.io/mcp-config-doctor" target="_blank" rel="noopener">Full 8-Tool Local MCP Server + TOML/Secret Audit ($6.99)</a>
+</p>
 
 A tiny, **zero-dependency** Python CLI that checks the two things that quietly break AI coding setups:
 
