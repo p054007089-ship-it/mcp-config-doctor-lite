@@ -70,7 +70,7 @@ User-level files are only read when you pass `--include-user-level` to `scan`.
 
 ## Lite vs Pro
 
-| Capability | Lite (this repo, MIT) | [MCP Config Doctor Pro ($6.99 with code `LAUNCH`, regular $9.99)](https://hocheung5.gumroad.com/l/mcp-config-doctor/LAUNCH) |
+| Capability | Lite (this repo, MIT) | [MCP Config Doctor Pro ($6.99 on itch.io — Free Browser Check)](https://p054007089.itch.io/mcp-config-doctor) |
 | :--- | :---: | :---: |
 | `scan`, JSON config lint, context size estimate | Included | Included |
 | Minimal read-only stdio MCP server (2 tools: `mcp_doctor_scan`, `mcp_doctor_lint_json`) | Included | Included |
