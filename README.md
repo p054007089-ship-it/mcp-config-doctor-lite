@@ -90,3 +90,9 @@ User-level files are only read when you pass `--include-user-level` to `scan`.
 ## License
 
 MIT - see [LICENSE](LICENSE).
+
+## Glama MCP Server Listing
+
+[![mcp-config-doctor-lite MCP server](https://glama.ai/mcp/servers/p054007089-ship-it/mcp-config-doctor-lite/badges/score.svg)](https://glama.ai/mcp/servers/p054007089-ship-it/mcp-config-doctor-lite)
+
+Browse tools, check the quality score, or test this server online via [MCP Inspector](https://glama.ai/mcp/inspector) on its [Glama listing](https://glama.ai/mcp/servers/p054007089-ship-it/mcp-config-doctor-lite).
