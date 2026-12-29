@@ -17,6 +17,19 @@ A tiny, **zero-dependency** Python CLI that checks the two things that quietly b
 
 Everything is **read-only**. Lite ships both a 3-command CLI (`mcpdoctor_lite.py`) and a minimal **2-tool stdio MCP server** (`mcp_doctor_lite_server.py`). Neither launches your configured servers, writes to your configs, or makes network calls.
 
+## Example Output (Synthetic Fixture)
+
+```text
+$ python3 mcpdoctor_lite.py lint-config .mcp.json
+[ERROR] duplicate server name: "filesystem"
+[ERROR] server "docs": command "uvx-missing" not found on PATH
+[WARN]  server "github": env var GITHUB_TOKEN is empty
+$ python3 mcpdoctor_lite.py estimate-context .
+AGENTS.md   18,400 chars (~4,600 est. tokens)  [REVIEW: consider splitting]
+```
+
+*(Example illustrates the exact rule classes covered; exact formatting depends on your config files.)*
+
 ## Commands
 
 | Command | What it does |
@@ -92,6 +105,7 @@ User-level files are only read when you pass `--include-user-level` to `scan`.
 
 ## Related Free Daily Resource
 
+- **Free Browser Dev Tools (Zero Signup on itch.io)** & **Visual Studio (10 Live Demos)**: [itch.io collection](https://itch.io/c/8748367/free-browser-dev-productivity-tools-zero-signup) · [papergrid27-visual-tasks gallery](https://p054007089-ship-it.github.io/papergrid27-visual-tasks/).
 - **AI Builder & MCP Signal Daily (Free Top-5 Archive)**: Ad-free primary-source links verified `HTTP 200` (zero social-platform scraping, zero copied articles) — [read on GitHub](https://github.com/p054007089-ship-it/daily-ai-signal-digest) or [subscribe to the full 4-track briefing on Gumroad ($2.88/mo or $25/yr · Pro $9.99/mo or $89/yr)](https://hocheung5.gumroad.com/l/ai-builder-signal-daily).
 
 ## License
