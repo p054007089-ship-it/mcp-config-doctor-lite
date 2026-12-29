@@ -7,7 +7,7 @@
 <p align="center">
   <strong><a href="https://p054007089.itch.io/mcp-config-doctor" target="_blank" rel="noopener">&#9654; Free Browser MCP Config Checker on itch.io (No Signup)</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://p054007089.itch.io/mcp-config-doctor" target="_blank" rel="noopener">Full 8-Tool Local MCP Server + TOML/Secret Audit ($6.99)</a>
+  <a href="https://p054007089.itch.io/mcp-config-doctor" target="_blank" rel="noopener">Full 8-Tool Local MCP Server + TOML/Secret Audit ($2.99)</a>
 </p>
 
 A tiny, **zero-dependency** Python CLI that checks the two things that quietly break AI coding setups:
@@ -77,7 +77,7 @@ User-level files are only read when you pass `--include-user-level` to `scan`.
 
 ## Lite vs Pro
 
-| Capability | Lite (this repo, MIT) | [MCP Config Doctor Pro ($6.99 on itch.io — Free Browser Check)](https://p054007089.itch.io/mcp-config-doctor) |
+| Capability | Lite (this repo, MIT) | [MCP Config Doctor Pro ($2.99 on itch.io — Free Browser Check)](https://p054007089.itch.io/mcp-config-doctor) |
 | :--- | :---: | :---: |
 | `scan`, JSON config lint, context size estimate | Included | Included |
 | Minimal read-only stdio MCP server (2 tools: `mcp_doctor_scan`, `mcp_doctor_lint_json`) | Included | Included |
