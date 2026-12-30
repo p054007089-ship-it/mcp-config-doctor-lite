@@ -105,7 +105,7 @@ User-level files are only read when you pass `--include-user-level` to `scan`.
 
 ## Related Free Daily Resource
 
-- **Free Browser Dev Tools (Zero Signup on itch.io)** & **Visual Studio (10 Live Demos)**: [itch.io collection](https://itch.io/c/8748367/free-browser-dev-productivity-tools-zero-signup) · [papergrid27-visual-tasks gallery](https://p054007089-ship-it.github.io/papergrid27-visual-tasks/).
+- **Free Browser Dev Tools (Zero Signup on itch.io)** & **Visual Studio (12 Live Demos)**: [itch.io collection](https://itch.io/c/8748367/free-browser-dev-productivity-tools-zero-signup) · [papergrid27-visual-tasks gallery](https://p054007089-ship-it.github.io/papergrid27-visual-tasks/).
 - **AI Builder & MCP Signal Daily (Free Top-5 Archive)**: Ad-free primary-source links verified `HTTP 200` (zero social-platform scraping, zero copied articles) — [read on GitHub](https://github.com/p054007089-ship-it/daily-ai-signal-digest) or [subscribe to the full 4-track briefing on Gumroad ($2.88/mo or $25/yr · Pro $9.99/mo or $89/yr)](https://hocheung5.gumroad.com/l/ai-builder-signal-daily).
 
 ## License
